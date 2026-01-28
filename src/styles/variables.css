@@ -1,0 +1,16 @@
+:root {
+  --bg-main: #0b0f19;
+  --bg-card: #11162a;
+  --bg-glass: rgba(255, 255, 255, 0.05);
+
+  --primary: #00e5ff;
+  --secondary: #00c853;
+
+  --text-main: #ffffff;
+  --text-muted: #9aa4bf;
+
+  --radius: 14px;
+  --radius-sm: 8px;
+
+  --transition: all 0.3s ease;
+}
