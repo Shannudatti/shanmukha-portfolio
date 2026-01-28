@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/shanmukha-portfolio/static/css/main.8006c00d.css",
+    "main.js": "/shanmukha-portfolio/static/js/main.6dd7f80b.js",
+    "index.html": "/shanmukha-portfolio/index.html",
+    "main.8006c00d.css.map": "/shanmukha-portfolio/static/css/main.8006c00d.css.map",
+    "main.6dd7f80b.js.map": "/shanmukha-portfolio/static/js/main.6dd7f80b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8006c00d.css",
+    "static/js/main.6dd7f80b.js"
+  ]
+}
